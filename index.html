@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAREA 3: Fetch vs Axios</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1> 👽 TAREA 3: Fetch vs Axios</h1>
+        <p class="intro">Compara dos formas de obtener datos</p>
+
+        <div class="card">
+            <h2>Fetch - API Nativa</h2>
+            <p>Forma de JavaScript puro</p>
+            <button onclick="usarFetch()">Obtener con Fetch</button>
+            <div id="resultFetch" class="result"></div>
+        </div>
+
+        <div class="card">
+            <h2>Axios - Librería</h2>
+            <p>Forma más simple</p>
+            <button onclick="usarAxios()">Obtener con Axios</button>
+            <div id="resultAxios" class="result"></div>
+        </div>
+
+        <footer>
+            <p>Módulo MET - Bootcamp Desarrollo Web y UX/UI</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
